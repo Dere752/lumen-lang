@@ -1,0 +1,15 @@
+{
+  "name": "lumen-lang",
+  "version": "1.0.0",
+  "description": "Lumen — a small, dynamically-typed programming language with a tree-walking interpreter, written from scratch in JavaScript (zero dependencies).",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "lumen": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

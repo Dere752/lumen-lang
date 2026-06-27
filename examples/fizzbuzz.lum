@@ -1,0 +1,14 @@
+# FizzBuzz — demonstrates loops, if / else if / else and the modulo operator.
+let n = 1;
+while (n <= 20) {
+  if (n % 15 == 0) {
+    print("FizzBuzz");
+  } else if (n % 3 == 0) {
+    print("Fizz");
+  } else if (n % 5 == 0) {
+    print("Buzz");
+  } else {
+    print(str(n));
+  }
+  n = n + 1;
+}

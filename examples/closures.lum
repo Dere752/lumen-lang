@@ -1,0 +1,24 @@
+# Closures & higher-order functions.
+
+# makeCounter returns a function that "remembers" its own private count.
+fn makeCounter() {
+  let count = 0;
+  return fn() {
+    count = count + 1;
+    return count;
+  };
+}
+
+let next = makeCounter();
+print(next());   # 1
+print(next());   # 2
+print(next());   # 3
+
+# Each counter is independent.
+let other = makeCounter();
+print(other());  # 1
+
+# Functions are first-class values.
+fn apply(f, x) { return f(x); }
+let square = fn(x) { return x * x; };
+print(apply(square, 9));  # 81
